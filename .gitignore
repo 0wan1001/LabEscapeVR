@@ -1,0 +1,53 @@
+# ---- Unity 가 만드는 폴더 ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.log
+*.blend1
+*.blend1.meta
+
+# ---- 코드 편집기 ----
+.vs/
+.vscode/
+.idea/
+.gradle/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ---- 운영체제 ----
+.DS_Store
+Thumbs.db
+
+# ---- 빌드 결과물 ----
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# ---- 외부 에셋 (에셋 스토어 / 외부에서 받은 에셋) ----
+# 외부에서 받은 에셋은 모두 Assets/ThirdParty 아래에 두고 저장소에서 제외한다.
+# (XR Interaction Toolkit Starter Assets 샘플인 Assets/Samples 는 포함한다.)
+/[Aa]ssets/ThirdParty/
+/[Aa]ssets/ThirdParty.meta
