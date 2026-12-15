@@ -38,7 +38,7 @@ namespace LabEscape.UI
 
             const string message =
                 "헤드셋이 연결되지 않았습니다.\n" +
-                "메타 퀘스트 링크 앱 실행 → 설정 > 일반 > OpenXR 런타임을 메타 퀘스트 링크로 지정 → 헤드셋에서 링크를 켠 뒤 다시 실행하세요.";
+                "메타 호라이즌 링크 앱 실행 → 설정 > 일반 > OpenXR 런타임을 메타 호라이즌 링크로 지정 → 헤드셋에서 링크를 켠 뒤 다시 실행하세요.";
             Debug.LogWarning("[LabEscape] OpenXR 이 초기화되지 않았습니다. " + message.Replace("\n", " "));
             if (noticeText != null)
                 noticeText.text = message;

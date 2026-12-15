@@ -4,8 +4,8 @@ Unity 6 와 XR Interaction Toolkit 3.7 로 만든 3단계 VR 방탈출 컨텐츠
 정전된 연구실에서 전원을 복구하고, 색 잠금장치를 풀고, 어두운 방에서 손전등으로 숨겨진 비밀번호를 찾아 제한 시간(10분) 안에 탈출합니다.
 
 - 엔진: Unity 6000.3.9f1 (URP)
-- XR: XR Plug-in Management, OpenXR (Oculus Touch / Meta Quest Touch Plus 컨트롤러 프로필), XR Interaction Toolkit 3.7.0 + Starter Assets
-- 기기: Meta Quest 3S + 메타 퀘스트 링크
+- XR: XR Plug-in Management, OpenXR 1.16.1 (Oculus Touch / Meta Quest Touch Plus 컨트롤러 프로필), XR Interaction Toolkit 3.7.0 + Starter Assets
+- 기기: Meta Quest 3S + 메타 호라이즌 링크
 - 씬: `Assets/LabEscape/Scenes/LabEscape.unity`
 
 ## 진행
@@ -56,7 +56,7 @@ Feedback/    SfxPlayer (코드로 만든 효과음), RendererTint
 
 ## 한글 폰트
 
-게임 안의 모든 글자는 한글입니다. `Assets/LabEscape/Fonts/MalgunGothic SDF.asset` 은 Windows 의 맑은 고딕을 **운영체제 폰트로 참조**(TextMesh Pro `DynamicOS` 모드)하는 폰트 에셋입니다. 폰트 파일(.ttf)은 프로젝트에 넣지 않았고, Windows PC(메타 퀘스트 링크)에서 실행하면 필요한 글자를 그때그때 만들어 씁니다.
+게임 안의 모든 글자는 한글입니다. `Assets/LabEscape/Fonts/MalgunGothic SDF.asset` 은 Windows 의 맑은 고딕을 **운영체제 폰트로 참조**(TextMesh Pro `DynamicOS` 모드)하는 폰트 에셋입니다. 폰트 파일(.ttf)은 프로젝트에 넣지 않았고, Windows PC(메타 호라이즌 링크)에서 실행하면 필요한 글자를 그때그때 만들어 씁니다.
 
 ## 외부 에셋
 

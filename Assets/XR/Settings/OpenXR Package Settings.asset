@@ -112,54 +112,6 @@ MonoBehaviour:
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
---- !u!114 &-8025759615250821394
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a9cc40e7c09aec94ca78bbcd76fc3508, type: 3}
-  m_Name: DebugUtilsFeature Standalone
-  m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.DebugUtilsFeature
-  m_enabled: 0
-  nameUi: Debug Utils
-  version: 1.0.0
-  featureIdInternal: com.unity.openxr.feature.debugutils
-  openxrExtensionStrings: XR_EXT_debug_utils
-  company: Unity
-  priority: 0
-  targetOpenXRApiVersion: 
-  required: 0
-  customRuntimeLoaderName: 
-  m_MessageSeverity: 4369
-  m_MessageType: 15
---- !u!114 &-6922024211242943611
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a9cc40e7c09aec94ca78bbcd76fc3508, type: 3}
-  m_Name: DebugUtilsFeature Android
-  m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.DebugUtilsFeature
-  m_enabled: 0
-  nameUi: Debug Utils
-  version: 1.0.0
-  featureIdInternal: com.unity.openxr.feature.debugutils
-  openxrExtensionStrings: XR_EXT_debug_utils
-  company: Unity
-  priority: 0
-  targetOpenXRApiVersion: 
-  required: 0
-  customRuntimeLoaderName: 
-  m_MessageSeverity: 4369
-  m_MessageType: 15
 --- !u!114 &-6840860255100833745
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -451,57 +403,6 @@ MonoBehaviour:
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
---- !u!114 &-1475470681254006723
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f96d1677c155dc14d9ac7a921f15085a, type: 3}
-  m_Name: MetaTemporalPixelSynthesisFeature Android
-  m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Meta.MetaTemporalPixelSynthesisFeature
-  m_enabled: 0
-  nameUi: 'Meta: Temporal Pixel Synthesis'
-  version: 1.0.0
-  featureIdInternal: com.unity.openxr.feature.meta.temporalpixelsynthesis
-  openxrExtensionStrings: XR_META_temporal_pixel_synthesis
-  company: Unity
-  priority: 0
-  targetOpenXRApiVersion: 
-  required: 0
-  customRuntimeLoaderName: 
-  defaultFoveaQuality: 3
-  defaultPeripheryQuality: 2
-  defaultFoveaRadius: 2
-  defaultEnableUpscaling: 0
-  defaultUpscalingQuality: 2
---- !u!114 &-942737757140043367
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ee92377a8e0c873458b71a94a80f3394, type: 3}
-  m_Name: ApiLayersFeature Standalone
-  m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.ApiLayersFeature
-  m_enabled: 0
-  nameUi: API Layers
-  version: 1.0.0
-  featureIdInternal: com.unity.openxr.feature.apilayers
-  openxrExtensionStrings: 
-  company: Unity
-  priority: 0
-  targetOpenXRApiVersion: 
-  required: 0
-  customRuntimeLoaderName: 
-  m_ApiLayers:
-    m_Collection: []
 --- !u!114 &-940494837832887371
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -594,10 +495,6 @@ MonoBehaviour:
   required: 0
   customRuntimeLoaderName: 
   enableSubsampledLayout: 0
-  useEyeTracking: 1
-  m_SkipFDMForFinalPassesSRP: 0
-  m_SkipFDMForFinalPassesSRPOverridden: 0
-  m_EnableDynamicFoveation: 0
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -657,29 +554,25 @@ MonoBehaviour:
   m_Name: Android
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
-  - {fileID: 1902864014058597649}
-  - {fileID: 9170206076712472882}
-  - {fileID: -940494837832887371}
-  - {fileID: 4501318603846660736}
-  - {fileID: -3256739534142185728}
-  - {fileID: -1542763197220439909}
-  - {fileID: -6224608672952141052}
-  - {fileID: 1978491161285082304}
-  - {fileID: 7806954648017928672}
-  - {fileID: -475315409243937716}
-  - {fileID: 4333934461395040322}
-  - {fileID: -5336007963008932887}
-  - {fileID: 8996255922036478468}
-  - {fileID: -2744443418113023418}
-  - {fileID: -5767886357363674130}
-  - {fileID: -6922024211242943611}
-  - {fileID: -3361105677542545430}
-  - {fileID: -8269621712507636859}
   - {fileID: 3727727812746663158}
-  - {fileID: -1475470681254006723}
-  - {fileID: 2637514623502481528}
   - {fileID: 3751893278837957923}
+  - {fileID: -3256739534142185728}
+  - {fileID: -2744443418113023418}
+  - {fileID: 2637514623502481528}
+  - {fileID: -475315409243937716}
   - {fileID: 2342735920417306008}
+  - {fileID: -6224608672952141052}
+  - {fileID: -5336007963008932887}
+  - {fileID: 4501318603846660736}
+  - {fileID: -3361105677542545430}
+  - {fileID: 4333934461395040322}
+  - {fileID: 8996255922036478468}
+  - {fileID: -940494837832887371}
+  - {fileID: 9170206076712472882}
+  - {fileID: -8269621712507636859}
+  - {fileID: -1542763197220439909}
+  - {fileID: 1902864014058597649}
+  - {fileID: -5767886357363674130}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -741,28 +634,6 @@ MonoBehaviour:
   customRuntimeLoaderName: 
   cacheSize: 1048576
   perThreadCacheSize: 51200
---- !u!114 &1978491161285082304
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9f06e90513f934dc6891726a9f2a0444, type: 3}
-  m_Name: AndroidMouseInteractionProfile Android
-  m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Interactions.AndroidMouseInteractionProfile
-  m_enabled: 0
-  nameUi: Android Mouse Interaction Profile
-  version: 0.0.1
-  featureIdInternal: com.unity.openxr.feature.input.androidmouse
-  openxrExtensionStrings: XR_ANDROID_mouse_interaction
-  company: Unity
-  priority: 0
-  targetOpenXRApiVersion: 
-  required: 0
-  customRuntimeLoaderName: 
 --- !u!114 &2342735920417306008
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -982,8 +853,8 @@ MonoBehaviour:
     enabled: 1
   forceRemoveInternetPermission: 0
   m_symmetricProjection: 0
+  m_foveatedRenderingApi: 0
   systemSplashScreen: {fileID: 0}
-  enableSystemKeyboard: 0
   m_optimizeBufferDiscards: 1
   lateLatchingMode: 0
   lateLatchingDebug: 0
@@ -1016,10 +887,6 @@ MonoBehaviour:
   required: 0
   customRuntimeLoaderName: 
   enableSubsampledLayout: 0
-  useEyeTracking: 1
-  m_SkipFDMForFinalPassesSRP: 0
-  m_SkipFDMForFinalPassesSRPOverridden: 0
-  m_EnableDynamicFoveation: 0
 --- !u!114 &5765029333107533193
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1033,27 +900,25 @@ MonoBehaviour:
   m_Name: Standalone
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
-  - {fileID: -8627670345803257779}
-  - {fileID: -3476255874046864523}
   - {fileID: -593889386320955731}
-  - {fileID: 3430327928930977007}
-  - {fileID: 8157936021938770863}
-  - {fileID: -942737757140043367}
-  - {fileID: 4928355005266024978}
-  - {fileID: 7889125678310895696}
-  - {fileID: 8368170332966806667}
-  - {fileID: -9022089247934772717}
   - {fileID: -3162671174263637900}
-  - {fileID: -6550599374087170105}
-  - {fileID: 2853209791581655679}
-  - {fileID: -8025759615250821394}
-  - {fileID: -885489791311238488}
-  - {fileID: 7512309658283088126}
-  - {fileID: 1718348956885667453}
   - {fileID: -6634642215139855278}
-  - {fileID: -8683928194390721601}
-  - {fileID: 3377132185387823575}
+  - {fileID: 4928355005266024978}
   - {fileID: -6840860255100833745}
+  - {fileID: 8157936021938770863}
+  - {fileID: -8683928194390721601}
+  - {fileID: -6550599374087170105}
+  - {fileID: 8368170332966806667}
+  - {fileID: 7512309658283088126}
+  - {fileID: 7889125678310895696}
+  - {fileID: -9022089247934772717}
+  - {fileID: 3377132185387823575}
+  - {fileID: -3476255874046864523}
+  - {fileID: 1718348956885667453}
+  - {fileID: 3430327928930977007}
+  - {fileID: -8627670345803257779}
+  - {fileID: -885489791311238488}
+  - {fileID: 2853209791581655679}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -1091,30 +956,6 @@ MonoBehaviour:
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
---- !u!114 &7806954648017928672
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ee92377a8e0c873458b71a94a80f3394, type: 3}
-  m_Name: ApiLayersFeature Android
-  m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.ApiLayersFeature
-  m_enabled: 0
-  nameUi: API Layers
-  version: 1.0.0
-  featureIdInternal: com.unity.openxr.feature.apilayers
-  openxrExtensionStrings: 
-  company: Unity
-  priority: 0
-  targetOpenXRApiVersion: 
-  required: 0
-  customRuntimeLoaderName: 
-  m_ApiLayers:
-    m_Collection: []
 --- !u!114 &7889125678310895696
 MonoBehaviour:
   m_ObjectHideFlags: 0
